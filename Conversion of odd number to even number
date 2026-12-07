@@ -1,0 +1,22 @@
+#include <iostream>
+using namespace std;
+
+int main()
+{
+    int num;
+
+    cout << "Enter an odd number: ";
+    cin >> num;
+
+    if (num % 2 != 0)
+    {
+        num = num + 1;
+        cout << "The even number is: " << num;
+    }
+    else
+    {
+        cout << "The number is already even.";
+    }
+
+    return 0;
+}
